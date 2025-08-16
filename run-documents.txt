@@ -1,0 +1,37 @@
+Project Name : ecommerce
+Application Name : ecommerceapp
+
+1. Run command to start Django Project :
+   >> * python -m django startproject ecommerce
+   >> cd ecommerce
+2. Create application :
+   >> * python manage.py startapp ecommerceapp
+      * All Index part inside this
+      * Home page
+3. Run server :
+   >> python manage.py runserver
+   >> After this always inform settings.py with changes First
+   >> Set settings,urls,etc...
+
+4. Ctrl + D : copy down same code...
+
+5. Ctrl+shift+R : refresh all css file
+
+6. Ctrl+F5 : refresh css all data, Hard reload
+
+7. Authentication app : python manage.py startapp auth
+
+8. Authentication app : python managr.py create superuser
+	username : radhe
+	Email : radhe@gmail.com
+	Password : radhe
+
+9. Create table in admin pannel : models.py
+ 	python manage.py makemigrations
+	python manage.py migrate
+
+Requirements :
+1. https://getbootstrap.com/
+2. https://bootstrapmade.com/
+3. https://www.flaticon.com/
+4. https://stackoverflow.com/questions/65950246/django-utils-six-for-django-3-1-5
